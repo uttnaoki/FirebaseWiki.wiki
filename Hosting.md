@@ -36,12 +36,12 @@ $ firebase init
 ? Set up automatic builds and deploys with GitHub? (y/N)
   [Enter]
 ```
-
+- 公開用にビルド（buildとdeployを一緒にしたコマンドをpackage.jsonに書いもいい）
 ```
 $ npm run build
 
 ```
-
+- ビルドしたソースをfirebaseにデプロイ（公開）
 ```
 $ firebase deploy
 ```
