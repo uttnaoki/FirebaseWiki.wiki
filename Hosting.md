@@ -4,7 +4,7 @@
 - クローンしたWebページをパブリックに公開（ホスティング）する手順を記載
 - 前提として適当なWebページのソースを用意（今回は`https://github.com/uttnaoki/simple-vue-list`を使用）
 
-## 手順
+## 事前準備
 
 - アプリのディレクトリへ移動
 ```
@@ -18,6 +18,10 @@ $ npm install -g firebase-tools
 ```
 $ firebase login
 ```
+
+## Firebaseのサイトでプロジェクト作成
+
+## ローカルのソースをFirebaseにデプロイ
 - firebaseでプロジェクト作成
 ```
 $ firebase init
@@ -36,7 +40,7 @@ $ firebase init
 ? Set up automatic builds and deploys with GitHub? (y/N)
   [Enter]
 ```
-- 公開用にビルド（buildとdeployを一緒にしたコマンドをpackage.jsonに書いもいい）
+- 公開用にビルド（buildとdeployを一緒にしたコマンドをpackage.jsonに書いてもいい）
 ```
 $ npm run build
 
