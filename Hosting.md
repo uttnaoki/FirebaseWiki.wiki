@@ -24,12 +24,16 @@ $ firebase login
 - Firebaseにサインイン
 - プロジェクト作成
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/001.PNG" height="400">
+
 - プロジェクト名を入力
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/002.PNG" height="400">
+
 - Googleアナリティクスはアカウントがあれば追加でもしたらいいと思います。
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/003.PNG" height="400">
+
 - 続行をクリック
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/004.PNG" height="400">
+
 - Firebase上でプロジェクトが作成されました
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/005.PNG" height="400">
 
