@@ -5,9 +5,9 @@
 
 ## 手順
 - gitとnodeは多分もう入ってる
-- vueインストール
+- モジュールをインストール
 ```
-$ npm install vue
+$ npm install
 ```
 - アプリダウンロード
 ```
