@@ -6,18 +6,20 @@
 
 ## 手順
 
+- アプリのディレクトリへ移動
 ```
-# アプリのディレクトリへ移動
 $ cd <path>/simple-vue-list
-
-# firebase-tools インストール
+```
+- firebase-tools インストール
+```
 $ npm install -g firebase-tools
-
-# ログイン
+```
+- ログイン
+```
 $ firebase login
-
-# firebaseでプロジェクト作成
-
+```
+- firebaseでプロジェクト作成
+```
 $ firebase init
 ? Are you ready to proceed? (Y/n)
   [Enter]
@@ -33,8 +35,13 @@ $ firebase init
   y [Enter]
 ? Set up automatic builds and deploys with GitHub? (y/N)
   [Enter]
+```
 
+```
 $ npm run build
 
+```
+
+```
 $ firebase deploy
 ```
