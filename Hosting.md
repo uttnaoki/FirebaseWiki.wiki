@@ -38,7 +38,7 @@ $ firebase login
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/005.PNG" height="400">
 
 ## ローカルのソースをFirebaseにデプロイ
-- firebaseでプロジェクト作成
+- ローカルのプロジェクトにfirebaseの設定をします
 ```
 $ firebase init
 ? Are you ready to proceed? (Y/n)
@@ -59,9 +59,10 @@ $ firebase init
 - 公開用にビルド（buildとdeployを一緒にしたコマンドをpackage.jsonに書いてもいい）
 ```
 $ npm run build
-
 ```
 - ビルドしたソースをfirebaseにデプロイ（公開）
 ```
 $ firebase deploy
 ```
+- 上記コマンドにより公開用URLが表示されるのでアクセスします（https://<プロジェクト名>.web.app/）
+<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/006.PNG" height="400">
