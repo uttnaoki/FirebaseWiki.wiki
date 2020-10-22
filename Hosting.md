@@ -1,1 +1,40 @@
 # Hosting
+
+## 概要
+- クローンしたWebページをパブリックに公開（ホスティング）する手順を記載
+- 前提として適当なWebページのソースを用意（今回は`https://github.com/uttnaoki/simple-vue-list`を使用）
+
+## 手順
+
+```
+# アプリのディレクトリへ移動
+$ cd <path>/simple-vue-list
+
+# firebase-tools インストール
+$ npm install -g firebase-tools
+
+# ログイン
+$ firebase login
+
+# firebaseでプロジェクト作成
+
+$ firebase init
+? Are you ready to proceed? (Y/n)
+  [Enter]
+( ) Hosting: Configure and deploy Firebase Hosting sites
+  [space, Enter]
+> Use an existing project
+  [Enter]
+> simple-vue-list (simple-vue-list)
+  [Enter]
+? What do you want to use as your public directory?
+  dist [Enter]
+? Configure as a single-page app (rewrite all urls to /index.html)? (y/N)
+  y [Enter]
+? Set up automatic builds and deploys with GitHub? (y/N)
+  [Enter]
+
+$ npm run build
+
+$ firebase deploy
+```
