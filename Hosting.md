@@ -21,7 +21,7 @@ $ firebase login
 
 ## Firebaseのサイトでプロジェクト作成
 
-<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/001.PNG" hight="300px">
+<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/001.PNG" hight="200px">
 
 ## ローカルのソースをFirebaseにデプロイ
 - firebaseでプロジェクト作成
