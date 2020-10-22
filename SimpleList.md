@@ -22,4 +22,4 @@ $ cd simple-vue-list
 $ npm run serve
 ```
 - 起動したサーバにブラウザでアクセスしてみる（http://localhost:8080/）
-<img srg="https://github.com/uttnaoki/FirebaseWiki/blob/main/SimpleList/001.PNG" height="400">
+<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/SimpleList/001.PNG" height="400">
