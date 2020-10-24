@@ -6,39 +6,36 @@
 
 ## 事前準備
 
-- アプリのディレクトリへ移動
+### アプリのディレクトリへ移動
 ```
 $ cd <path>/simple-vue-list
 ```
-- firebase-tools インストール
+### firebase-tools インストール
 ```
 $ npm install -g firebase-tools
 ```
-- ログイン
+### ログイン
 ```
 $ firebase login
 ```
 
 ## Firebaseのサイトでプロジェクト作成
 
-- Firebaseにサインイン
-- プロジェクト作成
-<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/001.PNG" height="400">
-
-- プロジェクト名を入力
+### Firebaseにサインイン
+- Firebaseのサイトにアクセスし、サインインします。
+### プロジェクト作成
+<img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/001.PNG" height="400">  
+### プロジェクト名を入力
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/002.PNG" height="400">
-
-- Googleアナリティクスはアカウントがあれば追加でもしたらいいと思います。
+### Googleアナリティクスはアカウントがあれば追加でもしたらいいと思います。
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/003.PNG" height="400">
-
-- 続行をクリック
+### 続行をクリック
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/004.PNG" height="400">
-
-- Firebase上でプロジェクトが作成されました
+### Firebase上でプロジェクトが作成されました
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/005.PNG" height="400">
 
 ## ローカルのソースをFirebaseにデプロイ
-- ローカルのプロジェクトにfirebaseの設定をします
+### ローカルのプロジェクトにfirebaseの設定をします
 ```
 $ firebase init
 ? Are you ready to proceed? (Y/n)
@@ -60,9 +57,9 @@ $ firebase init
 ```
 $ npm run build
 ```
-- ビルドしたソースをfirebaseにデプロイ（公開）
+### ビルドしたソースをfirebaseにデプロイ（公開）
 ```
 $ firebase deploy
 ```
-- 上記コマンドにより公開用URLが表示されるのでアクセスします（https://<プロジェクト名>.web.app/）
+### 上記コマンドにより公開用URLが表示されるのでアクセスします（https://<プロジェクト名>.web.app/）
 <img src="https://github.com/uttnaoki/FirebaseWiki/blob/main/Hosting/006.PNG" height="400">
