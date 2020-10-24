@@ -12,6 +12,7 @@ $ npm install
 - アプリダウンロード
 ```
 $ git clone https://github.com/uttnaoki/simple-vue-list.git
+$ git checkout before-firebase
 ```
 - アプリのディレクトリへ移動
 ```
